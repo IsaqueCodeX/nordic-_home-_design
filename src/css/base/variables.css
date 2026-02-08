@@ -1,0 +1,69 @@
+/* --------------------------------------------------------------------------
+   DESIGN TOKENS (CSS Custom Properties)
+   -------------------------------------------------------------------------- */
+:root {
+  /* Cores Principais */
+  --bg-color: #F9F8F6;
+  --bg-secondary: #F0EDE8;
+  --text-color: #2C2C2C;
+  --text-muted: #6B6B6B;
+  --accent-color: #8A9A5B;
+  --accent-hover: #7A8A4B;
+  --accent-sand: #C2B280;
+  --white: #FFFFFF;
+  --border-color: rgba(44, 44, 44, 0.1);
+  
+  /* Tipografia */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  /* Escala Tipográfica (ratio 1.333 - Perfect Fourth) */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.333rem;
+  --text-2xl: 1.777rem;
+  --text-3xl: 2.369rem;
+  --text-4xl: 3.157rem;
+  --text-5xl: 4.209rem;
+  --text-hero: clamp(2.5rem, 8vw, 5.5rem);
+  
+  /* Espaçamentos (8pt Grid) */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.5rem;   /* 24px */
+  --space-6: 2rem;     /* 32px */
+  --space-7: 2.5rem;   /* 40px */
+  --space-8: 3rem;     /* 48px */
+  --space-9: 4rem;     /* 64px */
+  --space-10: 5rem;    /* 80px */
+  --space-11: 6rem;    /* 96px */
+  --space-12: 8rem;    /* 128px */
+  
+  /* Bordas e Sombras */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  
+  /* Sombras */
+  --shadow-sm: 0 1px 2px rgba(44, 44, 44, 0.05);
+  --shadow-md: 0 4px 12px rgba(44, 44, 44, 0.08);
+  --shadow-lg: 0 8px 32px rgba(44, 44, 44, 0.1);
+  --shadow-xl: 0 16px 48px rgba(44, 44, 44, 0.12);
+  
+  /* Transições */
+  --transition-fast: 150ms ease-out;
+  --transition-base: 300ms ease-out;
+  --transition-slow: 500ms ease-out;
+  --transition-slower: 700ms ease-out;
+  
+  /* Layout */
+  --container-max: 1280px;
+  --container-padding: var(--space-5);
+  --header-height: 80px;
+}

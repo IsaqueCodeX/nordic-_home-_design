@@ -1,0 +1,39 @@
+/* --------------------------------------------------------------------------
+   CARDS / BENTO ITEMS
+   -------------------------------------------------------------------------- */
+.bento-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+}
+
+.bento-item__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.bento-item:hover .bento-item__image {
+  transform: scale(1.05);
+}
+
+.bento-item__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(44, 44, 44, 0.6) 0%,
+    rgba(44, 44, 44, 0) 60%
+  );
+  display: flex;
+  align-items: flex-end;
+  padding: var(--space-6);
+}
+
+.bento-item__title {
+  color: var(--white);
+  font-size: var(--text-2xl);
+  font-family: var(--font-display);
+}
